@@ -1,0 +1,212 @@
+@charset "utf-8";
+
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 0;
+  line-height: 0;
+}
+
+.wrapper *,
+.wrapper *:before,
+.wrapper *:after {
+  box-sizing: border-box;
+}
+.wrapper ol, .wrapper ul {
+	list-style: none;
+}
+
+.wrapper h1, .wrapper h2, .wrapper h3, .wrapper p, .wrapper dl, .wrapper dt, .wrapper dd, .wrapper ul, .wrapper li, ol,dl ,dt ,dd {
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+  font-size: 0;
+}
+
+/*============================
+#layout
+margin、paddingなどは親コンテナの幅を基準に％指定
+30pxなら30/640*100=4.69%、通常4.69%に設定
+画像は左右paddingとmax-widthでコントロール
+============================*/
+
+.wrapper {
+  max-width: 750px;
+  margin: 0 auto;
+  font-family: "Helvetica Neue",
+  Arial,
+  "Hiragino Kaku Gothic ProN",
+  "Hiragino Sans",
+  Meiryo,
+  sans-serif;
+  width: 100%;
+}
+
+.wrapper img {
+  max-width: 100%;
+  vertical-align: bottom;
+  display: block;
+}
+
+/* position:absolute使用時のコンテナに */
+.wrapper .p-box {
+  position: relative;
+  text-align: center;
+}
+
+.wrapper a {
+  transition: all 0.3s ease;
+}
+
+.wrapper a:hover {
+  opacity: .8;
+}
+
+.wrapper .p-box {
+  position: relative;
+}
+
+.wrapper img{
+  width: 100%;
+  height: auto;
+}
+
+
+/*============================
+main
+============================*/
+/* .wrapper .price{
+    position: relative;
+}
+.wrapper .btn_offer{
+  position: absolute;
+  bottom: 16.5%;
+  left:50%;
+  width: calc(579/750*100%);
+  -webkit-transform: translate(-50%, 0);
+  transform: translate(-50%, 0);
+}
+
+.wrapper .plan .btn_offer{
+  top: 47%;
+} */
+
+.cta{
+  padding: 0 30px 30px;
+
+  .cta_block{
+    position: relative;
+
+    a{
+      position: absolute;
+      bottom: 8%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(620 / 750 *100%) ;
+
+      img{
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+}
+
+.cta_02{
+  padding: 30px 30px 50px
+}
+
+.method{
+  position: relative;
+
+  &::before{
+    content: '';
+    background: url(../img/dietstart.png) no-repeat center center;
+    background-size: cover;
+    position: absolute;
+    top: -8%;
+    right: 0;
+    width: calc(299 / 750 *100%);
+    height: 10%;
+    z-index: 1;
+  }
+}
+
+footer {
+    max-width: 750px;
+    width: 100%;
+    padding: 30px 0 20px;
+    background: url(../img/copylight_bg.png);
+    background-size: cover;
+    color: #ffffff;
+    text-align: center;
+    margin: 0 auto;
+}
+
+footer a {
+    font-family: "Zen Kaku Gothic Antique", serif;
+    font-size: 14px;
+    margin-bottom: 20px;
+    display: inline-block;
+    color: #ffffff;
+    transition: .3s;
+    text-decoration: none;
+}
+
+footer a:hover {
+      opacity: 0.7; }
+
+footer small p {
+    font-size: 12px;
+}
+
+
+
+/* fix */
+
+/* .wrapper #fixdBtn{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  transition: all ease 0.3s;
+  width: 100%;
+  opacity: 1;
+ 
+ }
+ 
+ .wrapper #fixdBtn .fixed_inner{
+   max-width: 750px;
+   margin: 0 auto;
+ }
+ 
+ .wrapper #fixdBtn .btn_offer{
+   width: calc(579/750*100%);
+   margin: 0 auto;
+   position: relative;
+   left:auto;
+   transform:translate(0,0);
+ }
+ .wrapper #fixdBtn.is-bnrHide{
+   opacity: 0;
+   pointer-events: none;
+ 
+ } */
+
+
+
+@media screen and (max-width: 750px) {
+    #header {
+        font-size: 4.5vw;
+    }
+    th, td {
+        text-align: center;
+        padding: 2vw;
+        font-size: 4vw;
+    }
+    td label .current_month {
+        font-size: 4vw;
+        min-height: 10vw;
+        min-width: 10vw;
+    }
+
+}
